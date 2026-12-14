@@ -6,7 +6,7 @@ import Main from '../layouts/Main';
 const Index = () => (
   <Main
     description={
-      "Alex Keth's personal website. California based CSUS Comp Sci graduate, "
+      "Alex Keth's personal website. Integration Specialist at the California DMV and CSUS Computer Science graduate."
     }
   >
     <article className="post" id="index">
