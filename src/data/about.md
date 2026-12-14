@@ -1,6 +1,8 @@
 # Intro
 
-Hey, I'm Alex Keth, a seasoned Junior Software Engineer with over a year of expertise in Vue.js, JavaScript, HTML5, and CSS. In my recent role at Fire Engine RED, I contributed to enterprise-level, SaaS-based software in Agile/Scrum environments, utilizing AWS, Vue.js, LEMP stack, Jira, Bitbucket, and Bamboo CI. My diverse background includes experiences as a Recreation Assistant and Sales Associate, showcasing discipline, organizational skills, and customer-focused sales techniques. A California State University-Sacramento graduate, I bring a strong foundation in software engineering and a commitment to continuous learning. I'm eager to contribute to innovative projects and open to new challenges—let's connect!
+Hey, I'm Alex Keth, an Integration Specialist at the California Department of Motor Vehicles. I'm on the API Standards and Enablement Team, where I guide development teams in designing and building MuleSoft APIs, bring legacy APIs up to current standards, and help teams reduce technical debt and automate their tests.
+
+Before the DMV, I was a Junior Software Engineer at Fire Engine RED, where I started as an intern and worked on enterprise SaaS products with Vue.js, JavaScript, and AWS. I have a B.S. in Computer Science from California State University, Sacramento. Take a look at my [resume](/personal-site/resume) for the details, or [get in touch](/personal-site/contact).
 
 # Some history
 
@@ -8,10 +10,11 @@ Hey, I'm Alex Keth, a seasoned Junior Software Engineer with over a year of expe
 - 14 - 17, I played a lot of video games. My favorites included League of Legends, COD: Black Ops 1/2, and Counter-Strike: Global Offensive.
 - At 18, I started my first semester of undergraduate at CSU, Sacramento.
 - At 19, I finished my first year of college with a good understanding of Java and Object-Oriented Programming.
-- At 21, I completed my Data Structures and Algoritms class and started peeking interest in Software Development.
-- At 22, I graduated CSU, Sacramento with a Bacheolors of Science in Computer Science
+- At 21, I completed my Data Structures and Algorithms class and became interested in Software Development.
+- At 22, I graduated CSU, Sacramento with a Bachelor of Science in Computer Science
 - At 23, I landed my first Software Engineer Internship at Fire Engine RED and became promoted in place to a Junior Software Engineer.
-- At 24, I am continuous learning about software development and practicing leetcoode.
+- At 24, I kept learning about software development and practicing LeetCode.
+- At 26, I joined the California DMV as an Integration Specialist, working on MuleSoft APIs.
 
 Ask me in person for other stories that I'm afraid to share with the internet.
 

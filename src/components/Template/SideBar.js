@@ -22,16 +22,13 @@ const SideBar = () => (
     <section className="blurb">
       <h2>About</h2>
       <p>
-        Hi, I&apos;m Alex, a Computer Science graduate
-        from <a href="https://catalog.csus.edu/colleges/engineering-computer-science/computer-science/bs-in-computer-science/">California State University, Sacramento (CSUS)</a>.
-        I bring a wealth of experience as a former
-        Software Engineer at <a href="https://www.carnegiehighered.com/fire-engine-red-student-search/">Fire Engine RED</a>,
-        where I specialized in front-end development.
-        My commitment to excellence extends to all aspects
-        of the software stack, showcasing a versatile skill
-        set and a passion for delivering impactful solutions.
-        Explore my portfolio to discover more about my professional
-        journey and proficiency in software development.
+        Hi, I&apos;m Alex, an Integration Specialist at
+        the <a href="https://www.dmv.ca.gov/">California Department of Motor Vehicles</a>,
+        where I help development teams design and build MuleSoft APIs.
+        Before that, I was a Junior Software Engineer
+        at <a href="https://www.fire-engine-red.com/">Fire Engine RED</a>,
+        focused on front-end development. I studied Computer Science
+        at <a href="https://catalog.csus.edu/colleges/engineering-computer-science/computer-science/bs-in-computer-science/">California State University, Sacramento</a>.
       </p>
       <ul className="actions">
         <li>
