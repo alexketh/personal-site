@@ -39,29 +39,17 @@ jobs:
           cache: "npm"
       - name: Install
         run: npm ci
-      - name: Build and Render
+      - name: Build
         shell: bash
         run: |
-          # NOTE: Rendering can be flaky and react-snap is no
-          # longer maintained, so retry until I convert to next.
-          function retry {
-            local n=1
-            local max=5
-            local delay=1
-            while true; do
-              "$@" && break || {
-                if [[ $n -lt $max ]]; then
-                  ((n++))
-                  echo "Command failed. Attempt $n/$max:"
-                  sleep $delay;
-                else
-                  echo "The command has failed after $n attempts."
-                  return 1
-                fi
-              }
-            done
-          }
-          retry npm run predeploy
+          npm run build
+          # GitHub Pages serves static files only, so give every route its own
+          # copy of the app. 404.html covers unknown URLs.
+          for route in about resume projects stats contact; do
+            mkdir -p "build/$route"
+            cp build/index.html "build/$route/index.html"
+          done
+          cp build/index.html build/404.html
         env:
           NODE_ENV: production
           # Remove this line if you would like to skip using google analytics
