@@ -13,11 +13,28 @@
  */
 const work = [
   {
+    name: 'California Department of Motor Vehicles',
+    position: 'Information Technology Associate (Integration Specialist)',
+    url: 'https://www.dmv.ca.gov/',
+    startDate: '2025-04-01',
+    summary: `Permanent position on the API Standards and Enablement Team, part of the Enterprise
+      Applications Branch in Sacramento, CA. I work with MuleSoft, MUnit, API design and governance,
+      JWT authentication, and Salesforce integration.`,
+    highlights: [
+      'Guide development teams in designing and building MuleSoft APIs that follow department-wide integration standards.',
+      'Partner with teams to reduce technical debt and create automated MUnit tests.',
+      'Bring legacy APIs, built before the standards team existed, up to current standards.',
+      'Assisted with the transition to token-based (JWT) authentication for the MuleSoft-to-Salesforce connection.',
+      'Translate business requirements into technical requirements in collaboration with business and IT stakeholders.',
+      'Provide operational support for integration deployments and production incidents.',
+    ],
+  },
+  {
     name: 'Fire Engine RED',
     position: 'Junior Software Engineer',
     url: 'https://www.fire-engine-red.com/',
-    startDate: '2023-10-01',
-    endDate: '2022-10-01',
+    startDate: '2022-10-01',
+    endDate: '2023-10-01',
     summary: `Experienced Junior Software Engineer with a proven track record in web development, specializing in Vue.js,
       JavaScript, HTML5, and CSS (including SASS or LESS). I have over 1 year of hands-on experience working
       in Agile/Scrum environments, contributing to the development of enterprise-level, SaaS-based software
