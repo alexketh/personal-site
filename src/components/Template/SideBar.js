@@ -25,7 +25,7 @@ const SideBar = () => (
         Hi, I&apos;m Alex, an Integration Specialist at
         the <a href="https://www.dmv.ca.gov/">California Department of Motor Vehicles</a>,
         where I help development teams design and build MuleSoft APIs.
-        Before that, I was a Junior Software Engineer
+        Before that, I was a Software Engineer
         at <a href="https://www.fire-engine-red.com/">Fire Engine RED</a>,
         focused on front-end development. I studied Computer Science
         at <a href="https://catalog.csus.edu/colleges/engineering-computer-science/computer-science/bs-in-computer-science/">California State University, Sacramento</a>.

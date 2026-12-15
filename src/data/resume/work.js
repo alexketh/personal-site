@@ -31,11 +31,11 @@ const work = [
   },
   {
     name: 'Fire Engine RED',
-    position: 'Junior Software Engineer',
+    position: 'Software Engineer',
     url: 'https://www.fire-engine-red.com/',
     startDate: '2022-10-01',
     endDate: '2023-10-01',
-    summary: `Experienced Junior Software Engineer with a proven track record in web development, specializing in Vue.js,
+    summary: `Experienced Software Engineer with a proven track record in web development, specializing in Vue.js,
       JavaScript, HTML5, and CSS (including SASS or LESS). I have over 1 year of hands-on experience working
       in Agile/Scrum environments, contributing to the development of enterprise-level, SaaS-based software
       solutions. My proficiency extends to modern frameworks (SPA, MVC, MVVM) and the implementation of

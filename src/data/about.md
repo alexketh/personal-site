@@ -2,7 +2,7 @@
 
 Hey, I'm Alex Keth, an Integration Specialist at the California Department of Motor Vehicles. I'm on the API Standards and Enablement Team, where I guide development teams in designing and building MuleSoft APIs, bring legacy APIs up to current standards, and help teams reduce technical debt and automate their tests.
 
-Before the DMV, I was a Junior Software Engineer at Fire Engine RED, where I started as an intern and worked on enterprise SaaS products with Vue.js, JavaScript, and AWS. I have a B.S. in Computer Science from California State University, Sacramento. Take a look at my [resume](/personal-site/resume) for the details, or [get in touch](/personal-site/contact).
+Before the DMV, I was a Software Engineer at Fire Engine RED, where I started as an intern and worked on enterprise SaaS products with Vue.js, JavaScript, and AWS. I have a B.S. in Computer Science from California State University, Sacramento. Take a look at my [resume](/personal-site/resume) for the details, or [get in touch](/personal-site/contact).
 
 # Some history
 
@@ -12,7 +12,7 @@ Before the DMV, I was a Junior Software Engineer at Fire Engine RED, where I sta
 - At 19, I finished my first year of college with a good understanding of Java and Object-Oriented Programming.
 - At 21, I completed my Data Structures and Algorithms class and became interested in Software Development.
 - At 22, I graduated CSU, Sacramento with a Bachelor of Science in Computer Science
-- At 23, I landed my first Software Engineer Internship at Fire Engine RED and became promoted in place to a Junior Software Engineer.
+- At 23, I landed my first Software Engineer Internship at Fire Engine RED and became promoted in place to Software Engineer.
 - At 24, I kept learning about software development and practicing LeetCode.
 - At 26, I joined the California DMV as an Integration Specialist, working on MuleSoft APIs.
 
