@@ -65,14 +65,9 @@ const skills = [
     category: ['Web Development', 'Javascript'],
   },
   {
-    title: 'Git/Mercurial',
+    title: 'Git',
     competency: 3,
     category: ['Tools'],
-  },
-  {
-    title: 'Google Cloud Compute',
-    competency: 1,
-    category: ['Tools', 'Web Development'],
   },
   {
     title: 'Typescript',
@@ -95,24 +90,34 @@ const skills = [
     category: ['Languages'],
   },
   {
-    title: 'MATLAB',
-    competency: 2,
-    category: ['Languages'],
-  },
-  {
-    title: 'R',
-    competency: 2,
-    category: ['Languages'],
-  },
-  {
     title: 'Data Visualization',
     competency: 3,
     category: ['Data Science', 'Javascript'],
   },
   {
-    title: 'GraphQL',
-    competency: 2,
-    category: ['Web Development', 'Databases'],
+    title: 'MuleSoft',
+    competency: 3,
+    category: ['Integration', 'Tools'],
+  },
+  {
+    title: 'MUnit',
+    competency: 3,
+    category: ['Integration', 'Tools'],
+  },
+  {
+    title: 'API Design and Governance',
+    competency: 3,
+    category: ['Integration', 'Web Development'],
+  },
+  {
+    title: 'JWT Authentication',
+    competency: 3,
+    category: ['Integration', 'Web Development'],
+  },
+  {
+    title: 'Salesforce Integration',
+    competency: 3,
+    category: ['Integration'],
   },
 ].map((skill) => ({ ...skill, category: skill.category.sort() }));
 
