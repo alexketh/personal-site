@@ -14,7 +14,7 @@ const SideBar = () => (
       <header>
         <h2>Alex Keth</h2>
         <p>
-          <a href="mailto:alexketh@gmail.com">alexketh@gmail.com</a>
+          <a href="mailto:alexketh.ca@gmail.com">alexketh.ca@gmail.com</a>
         </p>
       </header>
     </section>

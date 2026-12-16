@@ -8,7 +8,7 @@ import ContactIcons from '../components/Contact/ContactIcons';
 const Contact = () => (
   <Main
     title="Contact"
-    description="Contact Alex Keth via email @ alexketh.ca@gmail.com.com"
+    description="Contact Alex Keth via email @ alexketh.ca@gmail.com"
   >
     <article className="post" id="contact">
       <header>
